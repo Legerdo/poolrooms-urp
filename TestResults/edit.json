@@ -1,0 +1,14 @@
+{"fullName":"Pools.Tests.SceneAssetTests.BakeIsComplete","status":"Passed","duration":0.0052861,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.DataMapsAreLinear","status":"Passed","duration":0.00747,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.EveryOpenWaterBodyHasOneSurfaceAtItsLevel","status":"Passed","duration":0.0082233,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.EveryReflectionProbeStaysInItsRoom","status":"Passed","duration":0.0018191,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.EveryRendererHasMeshAndMaterials","status":"Passed","duration":0.0030307,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.GpuAndCpuShareTheWaveLayout","status":"Passed","duration":0.0008806,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.LightmapChartsDoNotOverlap","status":"Passed","duration":0.7010857,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.ManifestDescribesEveryArtFile","status":"Passed","duration":1.5446545,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.MaterialInputsAreComplete","status":"Passed","duration":0.0090651,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.NoMissingScriptsOrReferences","status":"Passed","duration":0.008385,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.OnlyTheGameSceneIsBuilt","status":"Passed","duration":0.0007396,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.ReferencePhotographsStayOutsideTheProject","status":"Passed","duration":3.4832888,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.RenderSettingsAreTheAgreedOnes","status":"Passed","duration":0.0032385,"message":null,"stackTrace":null}
+{"fullName":"Pools.Tests.SceneAssetTests.VersionsAreLocked","status":"Passed","duration":0.0007719,"message":null,"stackTrace":null}

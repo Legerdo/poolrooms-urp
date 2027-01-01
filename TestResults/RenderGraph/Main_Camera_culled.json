@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "error": null,
+  "data": {
+    "executionName": "Main Camera",
+    "culledPasses": []
+  }
+}

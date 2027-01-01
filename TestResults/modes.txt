@@ -1,0 +1,6 @@
+identical route logs: False
+B sideways walk 21.72 .. 34.22 s
+pixels where the techniques differ by more than 6/255: 27.0 % of the picture
+  probe   flicker mean 5.60 P95 19.08 max 34.91 /255; share of reflection pixels with flicker > 20: 6.17 %; whole-picture jumps > 1/255: 2
+  ssr     flicker mean 5.68 P95 19.66 max 37.00 /255; share of reflection pixels with flicker > 20: 6.19 %; whole-picture jumps > 1/255: 2
+  planar  flicker mean 6.47 P95 22.27 max 41.84 /255; share of reflection pixels with flicker > 20: 7.21 %; whole-picture jumps > 1/255: 1

@@ -1,0 +1,32 @@
+# Unity가 다시 만드는 것
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uilds/
+*.csproj
+*.sln
+*.slnx
+.vs/
+.vscode/
+.idea/
+
+# 도구 설정과 작업용 스크립트
+/.claude/
+/.agents/
+/AgentScripts/
+
+# 캡처 원본. 대표 이미지는 Docs/images, 영상은 릴리즈에 있다
+/Captures/
+/Docs/video/
+
+# 로컬 경로가 적힌 로그
+*.log
+/Bench/*/run.txt
+
+# 프레임별 원본 측정값은 릴리즈의 압축 파일에 있다
+/Bench/*/frames.csv
+
+__pycache__/
+*.pyc

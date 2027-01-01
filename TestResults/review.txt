@@ -1,0 +1,40 @@
+6738 frames, 112.30 s; largest jump of the mean level 13.10/255 at 80.22 s; largest flash 6.39 at 80.23 s; largest frame difference 18.7 at 20.77 s
+  top jump [(13.1, np.float64(80.22)), (7.28, np.float64(80.2)), (6.71, np.float64(80.23)), (4.93, np.float64(52.0)), (4.79, np.float64(35.32)), (3.38, np.float64(36.73)), (3.32, np.float64(36.75)), (3.1, np.float64(51.97))]
+  top flash [(6.39, np.float64(80.22)), (5.82, np.float64(80.2)), (5.27, np.float64(52.0)), (4.63, np.float64(80.23)), (4.4, np.float64(80.18)), (3.38, np.float64(36.75)), (3.28, np.float64(51.98)), (3.28, np.float64(35.32))]
+  black or frozen frames: 0 0
+sound 112.32 s, peak 0.553, clipped samples 0, silent windows 0, largest sample step 0.060 at 99.78 s
+     0.6s after A entrance                   level  -36.2 dB (floor  -39.7)  centroid    308 Hz  >3 kHz share  0.44 %
+     5.8s after A puddle                     level  -34.4 dB (floor  -37.3)  centroid    326 Hz  >3 kHz share  0.80 %
+     7.4s after A past puddle                level  -37.6 dB (floor  -38.8)  centroid    308 Hz  >3 kHz share  0.17 %
+     9.8s after A look back                  level  -37.6 dB (floor  -40.9)  centroid    314 Hz  >3 kHz share  0.17 %
+    11.2s after A bend                       level  -37.7 dB (floor  -40.9)  centroid    315 Hz  >3 kHz share  0.13 %
+    12.3s after A exit leg                   level  -37.5 dB (floor  -41.7)  centroid    320 Hz  >3 kHz share  3.39 %
+    14.1s after A foot bath                  level  -36.1 dB (floor  -39.2)  centroid    486 Hz  >3 kHz share  5.90 %
+    17.4s after B reveal                     level  -34.7 dB (floor  -37.8)  centroid    189 Hz  >3 kHz share  0.10 %
+    20.0s after B south west corner          level  -33.2 dB (floor  -35.9)  centroid    245 Hz  >3 kHz share  0.08 %
+    21.7s after B edge 1                     level  -34.0 dB (floor  -37.0)  centroid    245 Hz  >3 kHz share  0.11 %
+    27.4s after B edge 2 column leaves view  level  -34.3 dB (floor  -36.9)  centroid    231 Hz  >3 kHz share  0.10 %
+    34.2s after B edge 3                     level  -34.4 dB (floor  -37.3)  centroid    230 Hz  >3 kHz share  0.10 %
+    37.3s after B north west                 level  -34.3 dB (floor  -38.4)  centroid    261 Hz  >3 kHz share  0.09 %
+    39.2s after Passage in                   level  -36.4 dB (floor  -40.0)  centroid    141 Hz  >3 kHz share  0.14 %
+    41.5s after Passage out                  level  -33.0 dB (floor  -35.6)  centroid     94 Hz  >3 kHz share  0.27 %
+    45.2s after C west deck                  level  -32.1 dB (floor  -35.0)  centroid     91 Hz  >3 kHz share  0.09 %
+    48.1s after C stair head                 level  -32.0 dB (floor  -34.8)  centroid     97 Hz  >3 kHz share  0.09 %
+    48.6s after C stair top                  level  -29.0 dB (floor  -33.3)  centroid    340 Hz  >3 kHz share  1.54 %
+    51.6s after C stair down                 level  -24.6 dB (floor  -32.6)  centroid    111 Hz  >3 kHz share  0.00 %
+    53.3s after C dive                       level  -26.2 dB (floor  -28.7)  centroid     74 Hz  >3 kHz share  0.00 %
+    55.9s after C deep                       level  -25.7 dB (floor  -28.2)  centroid     70 Hz  >3 kHz share  0.00 %
+    59.2s after C look up                    level  -26.0 dB (floor  -29.1)  centroid     74 Hz  >3 kHz share  0.00 %
+    63.1s after Tunnel in                    level  -25.8 dB (floor  -28.5)  centroid     74 Hz  >3 kHz share  0.00 %
+    67.8s after Tunnel middle                level  -25.7 dB (floor  -28.5)  centroid     73 Hz  >3 kHz share  0.00 %
+    73.0s after Tunnel out                   level  -26.4 dB (floor  -29.2)  centroid     73 Hz  >3 kHz share  0.00 %
+    77.1s after B look up                    level  -24.4 dB (floor  -27.3)  centroid    113 Hz  >3 kHz share  0.77 %
+    80.5s after B surfacing                  level  -31.0 dB (floor  -37.0)  centroid    350 Hz  >3 kHz share  0.78 %
+    87.0s after B swim                       level  -29.2 dB (floor  -36.0)  centroid    394 Hz  >3 kHz share  0.78 %
+    91.6s after B stair approach             level  -27.7 dB (floor  -30.4)  centroid    455 Hz  >3 kHz share  0.80 %
+    93.5s after B stair foot                 level  -30.1 dB (floor  -33.8)  centroid    588 Hz  >3 kHz share  2.48 %
+    95.8s after B stair exit                 level  -34.0 dB (floor  -36.7)  centroid    182 Hz  >3 kHz share  0.13 %
+    98.1s after Return B                     level  -35.8 dB (floor  -40.3)  centroid    273 Hz  >3 kHz share  3.22 %
+    99.8s after Return bath                  level  -36.5 dB (floor  -41.8)  centroid    614 Hz  >3 kHz share  6.24 %
+   102.5s after Return bend                  level  -37.2 dB (floor  -40.7)  centroid    306 Hz  >3 kHz share  0.18 %
+   104.2s after Return corridor              level  -35.8 dB (floor  -39.3)  centroid    314 Hz  >3 kHz share  0.51 %

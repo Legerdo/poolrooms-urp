@@ -1,0 +1,316 @@
+{
+  "ok": true,
+  "error": null,
+  "data": {
+    "executionName": "Main Camera",
+    "resourceCount": 51,
+    "resources": [
+      {
+        "index": 0,
+        "name": "<null>",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 1,
+        "name": "UnityBlack",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 2,
+        "name": "UnityWhite",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 3,
+        "name": "DefaultShadowTexture",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 4,
+        "name": "Backbuffer color",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 5,
+        "name": "Backbuffer depth",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 6,
+        "name": "_CameraTargetAttachment",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 7,
+        "name": "_CameraDepthAttachment",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 8,
+        "name": "_CameraDepthTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 9,
+        "name": "_CameraNormalsTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 10,
+        "name": "_MotionVectorTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 11,
+        "name": "_MotionVectorDepthTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 12,
+        "name": "_InternalColorGradingLut",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 13,
+        "name": "SSRDepthTransparentTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 14,
+        "name": "SSRNormalTransparentTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 15,
+        "name": "_SSAO_OcclusionTexture0",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 16,
+        "name": "_ScreenSpaceOcclusionTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 17,
+        "name": "_SSAO_OcclusionTexture1",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 18,
+        "name": "_SSR_ReflectionTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 19,
+        "name": "_ScreenSpaceReflectionTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 20,
+        "name": "_SSR_DepthPyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 21,
+        "name": "RawColorHistory0",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 22,
+        "name": "ScreenSpaceReflectionDepthHistory0",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 23,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 24,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 25,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 26,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 27,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 28,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 29,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 30,
+        "name": "Temporary Downsampled Pyramid",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 31,
+        "name": "ScreenSpaceReflectionDepthHistory0",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 32,
+        "name": "_CameraOpaqueTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 33,
+        "name": "RawColorHistory0",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 34,
+        "name": "CameraColorTemporalAA",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 35,
+        "name": "TaaAccumulationTex0",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 36,
+        "name": "_BloomMipDown0",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 37,
+        "name": "_BloomMipUp0",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 38,
+        "name": "_BloomMipDown1",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 39,
+        "name": "_BloomMipUp1",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 40,
+        "name": "_BloomMipDown2",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 41,
+        "name": "_BloomMipUp2",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 42,
+        "name": "_BloomMipDown3",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 43,
+        "name": "_BloomMipUp3",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 44,
+        "name": "_BloomMipDown4",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 45,
+        "name": "_BloomMipUp4",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 46,
+        "name": "_BloomMipDown5",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 47,
+        "name": "_BloomMipUp5",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 48,
+        "name": "_CameraColorAfterPostProcessing",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 0,
+        "name": "<null>",
+        "type": "Buffer",
+        "imported": true
+      },
+      {
+        "index": 0,
+        "name": "<null>",
+        "type": "AccelerationStructure",
+        "imported": true
+      }
+    ]
+  }
+}

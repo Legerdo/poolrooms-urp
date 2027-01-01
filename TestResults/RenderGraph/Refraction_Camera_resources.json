@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "error": null,
+  "data": {
+    "executionName": "Refraction Camera",
+    "resourceCount": 14,
+    "resources": [
+      {
+        "index": 0,
+        "name": "<null>",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 1,
+        "name": "UnityBlack",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 2,
+        "name": "UnityWhite",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 3,
+        "name": "DefaultShadowTexture",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 4,
+        "name": "Backbuffer color",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 5,
+        "name": "Backbuffer depth",
+        "type": "Texture",
+        "imported": true
+      },
+      {
+        "index": 6,
+        "name": "_CameraTargetAttachment",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 7,
+        "name": "_CameraDepthAttachment",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 8,
+        "name": "_CameraDepthTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 9,
+        "name": "_CameraNormalsTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 10,
+        "name": "_MotionVectorTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 11,
+        "name": "_MotionVectorDepthTexture",
+        "type": "Texture",
+        "imported": false
+      },
+      {
+        "index": 0,
+        "name": "<null>",
+        "type": "Buffer",
+        "imported": true
+      },
+      {
+        "index": 0,
+        "name": "<null>",
+        "type": "AccelerationStructure",
+        "imported": true
+      }
+    ]
+  }
+}

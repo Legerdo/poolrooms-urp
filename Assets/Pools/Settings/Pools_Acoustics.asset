@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b14dd838a8027f049929359f756603c8, type: 3}
+  m_Name: Pools_Acoustics
+  m_EditorClassIdentifier: Pools.Runtime::Pools.AcousticSpace
+  zones:
+  - name: Flooded passage
+    min: {x: 7.5, y: -3, z: 30}
+    max: {x: 9.9, y: -0.9, z: 42.6}
+    decay: 1.2
+    decayHF: 0.3
+    room: -900
+    roomHF: -1500
+    reflections: -700
+    reverb: -400
+    reflectionsDelay: 0.005
+    reverbDelay: 0.01
+    airHall: 0
+    airCorridor: 0
+    airTank: 0
+    lapping: 0
+  - name: A corridor
+    min: {x: -9, y: 0, z: -8.1}
+    max: {x: 8.1, y: 2.7, z: -6}
+    decay: 1.05
+    decayHF: 0.7
+    room: -750
+    roomHF: -350
+    reflections: -500
+    reverb: -350
+    reflectionsDelay: 0.006
+    reverbDelay: 0.011
+    airHall: 0.05
+    airCorridor: 1
+    airTank: 0
+    lapping: 0
+  - name: A exit leg
+    min: {x: 6, y: -0.15, z: -6}
+    max: {x: 8.1, y: 2.7, z: 0}
+    decay: 1.25
+    decayHF: 0.65
+    room: -750
+    roomHF: -450
+    reflections: -600
+    reverb: -350
+    reflectionsDelay: 0.007
+    reverbDelay: 0.012
+    airHall: 0.35
+    airCorridor: 0.6
+    airTank: 0
+    lapping: 0.15
+  - name: B hall
+    min: {x: 0, y: -3, z: 0}
+    max: {x: 21, y: 9, z: 36}
+    decay: 3.6
+    decayHF: 0.52
+    room: -950
+    roomHF: -700
+    reflections: -1700
+    reverb: -250
+    reflectionsDelay: 0.034
+    reverbDelay: 0.052
+    airHall: 1
+    airCorridor: 0
+    airTank: 0.1
+    lapping: 1
+  - name: Passage
+    min: {x: 1.5, y: 0, z: 36}
+    max: {x: 3.6, y: 2.7, z: 39.6}
+    decay: 1.15
+    decayHF: 0.6
+    room: -800
+    roomHF: -600
+    reflections: -600
+    reverb: -350
+    reflectionsDelay: 0.006
+    reverbDelay: 0.011
+    airHall: 0.35
+    airCorridor: 0.3
+    airTank: 0.35
+    lapping: 0.2
+  - name: C tank room
+    min: {x: 0, y: -4.8, z: 39.6}
+    max: {x: 12, y: 5.4, z: 52.2}
+    decay: 2.3
+    decayHF: 0.45
+    room: -750
+    roomHF: -950
+    reflections: -1100
+    reverb: -200
+    reflectionsDelay: 0.016
+    reverbDelay: 0.026
+    airHall: 0.05
+    airCorridor: 0
+    airTank: 1
+    lapping: 0.45
+  portals:
+  - a: 1
+    b: 2
+    centre: {x: 7.05, y: 1.35, z: -6}
+  - a: 2
+    b: 3
+    centre: {x: 7.05, y: 1.35, z: 0}
+  - a: 3
+    b: 4
+    centre: {x: 2.55, y: 1.3, z: 36}
+  - a: 4
+    b: 5
+    centre: {x: 2.55, y: 1.3, z: 39.6}
+  - a: 3
+    b: 0
+    centre: {x: 8.7, y: -1.95, z: 30}
+  - a: 0
+    b: 5
+    centre: {x: 8.7, y: -1.95, z: 42.6}

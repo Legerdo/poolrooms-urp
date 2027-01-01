@@ -1,0 +1,3 @@
+{ "name": "Pools.Editor", "rootNamespace": "Pools.EditorTools",
+  "references": ["Pools.Runtime", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Core.Editor", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Universal.Editor", "Unity.InputSystem"],
+  "includePlatforms": ["Editor"], "autoReferenced": true }

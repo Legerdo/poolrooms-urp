@@ -1,0 +1,53 @@
+{
+  "ok": true,
+  "error": null,
+  "data": {
+    "executionName": "Refraction Camera",
+    "passCount": 7,
+    "culledCount": 0,
+    "passes": [
+      {
+        "index": 0,
+        "name": "Initialize Frame",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 1,
+        "name": "Setup Forward Lights",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 2,
+        "name": "Setup Debug Properties",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 3,
+        "name": "Setup Camera Properties",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 4,
+        "name": "Draw Opaque Objects",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 5,
+        "name": "Draw Transparent Objects",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 6,
+        "name": "Blit Final To Back Buffer",
+        "type": "Raster",
+        "culled": false
+      }
+    ]
+  }
+}

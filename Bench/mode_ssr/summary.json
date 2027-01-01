@@ -1,0 +1,7 @@
+{ "result": "completed 1 laps", "failure": null, "gpu": "NVIDIA GeForce RTX 5080", "api": "Direct3D12", "cpu": "AMD Ryzen 7 9800X3D 8-Core Processor", "resolution": "2560x1440", "renderScale": 1, "developmentBuild": false, "vSync": 0, "targetFps": -1, "reflection": "ScreenSpace", "swimStateChanges": 4, "submergeChanges": 4, "frames": 36181, "seconds": 110.645, "averageFps": 327.001, "framesOver33ms": 4, "framesWithoutTimings": 231, "gcCollections": 7, "managedHeapGrowthBytes": -155648,
+  "frameMs": { "samples": 36181, "mean": 3.058, "p50": 2.97, "p95": 4.818, "p99": 5.549, "max": 62.096 },
+  "gpuMs": { "samples": 35950, "mean": 2.746, "p50": 2.609, "p95": 4.199, "p99": 4.725, "max": 7.314 },
+  "cpuMainThreadMs": { "samples": 35950, "mean": 0.814, "p50": 0.817, "p95": 1.184, "p99": 1.406, "max": 62.07 },
+  "cpuRenderThreadMs": { "samples": 35950, "mean": 0.546, "p50": 0.505, "p95": 0.781, "p99": 0.954, "max": 18.007 },
+  "cpuMainPresentWaitMs": { "samples": 35950, "mean": 2.242, "p50": 2.102, "p95": 3.921, "p99": 4.654, "max": 37.138 },
+  "cpuFrameMs": { "samples": 35950, "mean": 3.061, "p50": 2.972, "p95": 4.819, "p99": 5.544, "max": 62.08 } }

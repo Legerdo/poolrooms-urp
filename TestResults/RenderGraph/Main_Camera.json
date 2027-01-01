@@ -1,0 +1,293 @@
+{
+  "ok": true,
+  "error": null,
+  "data": {
+    "executionName": "Main Camera",
+    "passCount": 47,
+    "culledCount": 0,
+    "passes": [
+      {
+        "index": 0,
+        "name": "Initialize Frame",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 1,
+        "name": "Setup Forward Lights",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 2,
+        "name": "Setup Debug Properties",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 3,
+        "name": "Setup Camera Properties",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 4,
+        "name": "Blit Color LUT",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 5,
+        "name": "Draw Depth Normal Prepass",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 6,
+        "name": "Draw Motion Vectors",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 7,
+        "name": "Copy Depth",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 8,
+        "name": "Copy Normal Texture",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 9,
+        "name": "SSR Depth Normal Only Transparent",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 10,
+        "name": "Blit SSAO",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 11,
+        "name": "Blur SSAO Horizontal (High)",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 12,
+        "name": "Blur SSAO Vertical (High)",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 13,
+        "name": "Blur SSAO Final (High)",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 14,
+        "name": "Cleanup SSAO",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 15,
+        "name": "Begin Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 16,
+        "name": "Begin Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 17,
+        "name": "Copy depth to mip 0",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 18,
+        "name": "Generate Depth Buffer MIP Chain",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 19,
+        "name": "End Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 20,
+        "name": "SSR - Main Pass",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 21,
+        "name": "Begin Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 22,
+        "name": "End Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 23,
+        "name": "Begin Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 24,
+        "name": "Copy mip 0",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 25,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 26,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 27,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 28,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 29,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 30,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 31,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 32,
+        "name": "Color Pyramid - MIP Chain (Compute)",
+        "type": "Compute",
+        "culled": false
+      },
+      {
+        "index": 33,
+        "name": "End Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 34,
+        "name": "End Profile",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 35,
+        "name": "Blit Pass Utility",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 36,
+        "name": "Draw Opaque Objects",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 37,
+        "name": "Copy Color",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 38,
+        "name": "Draw Transparent Objects",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 39,
+        "name": "Copy Color",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 40,
+        "name": "Temporal Anti-aliasing",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 41,
+        "name": "Temporal Anti-aliasing Copy History",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 42,
+        "name": "Bloom",
+        "type": "Unsafe",
+        "culled": false
+      },
+      {
+        "index": 43,
+        "name": "Uber Post Process",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 44,
+        "name": "Blit Final Post Processing",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 45,
+        "name": "Draw UIToolkit/u GUI Overlay",
+        "type": "Raster",
+        "culled": false
+      },
+      {
+        "index": 46,
+        "name": "Draw IMGUI/Software Cursor Overlay",
+        "type": "Unsafe",
+        "culled": false
+      }
+    ]
+  }
+}

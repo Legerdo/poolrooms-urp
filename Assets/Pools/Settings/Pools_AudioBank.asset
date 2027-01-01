@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef6ce0e5feb31de4782cdbb8ca74383b, type: 3}
+  m_Name: Pools_AudioBank
+  m_EditorClassIdentifier: Pools.Runtime::Pools.AudioBank
+  stepDry:
+  - {fileID: 8300000, guid: 23385ed0e25f7164e95dafe2d08f134d, type: 3}
+  - {fileID: 8300000, guid: 9a58e8c84c4973e45aa3a018a8002f63, type: 3}
+  - {fileID: 8300000, guid: 1b61f64a53c694e42903b15e561056e6, type: 3}
+  - {fileID: 8300000, guid: 023b832af2ff09b41910f0896bbc0713, type: 3}
+  - {fileID: 8300000, guid: 57e7bf7da03ef144ebcea3ae7c38f16f, type: 3}
+  - {fileID: 8300000, guid: 5f86c5077823488418c64c1ba6c0965e, type: 3}
+  stepWet:
+  - {fileID: 8300000, guid: 29ecc1044a7048145bd931c26ce556df, type: 3}
+  - {fileID: 8300000, guid: 4c1c189d58ae36d4285aed43fd2dad97, type: 3}
+  - {fileID: 8300000, guid: 0e26eb025cc29e544b1349d20ff49136, type: 3}
+  - {fileID: 8300000, guid: 220ea088f9f368543b3799cf59d7d773, type: 3}
+  - {fileID: 8300000, guid: c544729162490524d9fa0f2fab4d376d, type: 3}
+  - {fileID: 8300000, guid: a746dc5320031f14eb4cccf21debc331, type: 3}
+  stepWater:
+  - {fileID: 8300000, guid: 2f64d1cd70b8df744aaf5b0ebe02b6b6, type: 3}
+  - {fileID: 8300000, guid: 128a1510a7ee6004d9b7ea752cc03d3f, type: 3}
+  - {fileID: 8300000, guid: 9c601282c410e034f9b80758c8d06194, type: 3}
+  - {fileID: 8300000, guid: e564985f3f3540c468e6477aa88edbc1, type: 3}
+  - {fileID: 8300000, guid: 3a8006002dcf5dd478171141b91d8819, type: 3}
+  - {fileID: 8300000, guid: 36903c1073bb06e45b41010e153312ae, type: 3}
+  wade:
+  - {fileID: 8300000, guid: 4f7294db75e046747a1b10e2a61ebc95, type: 3}
+  - {fileID: 8300000, guid: 62f3bf16624a8af458627bfae2e1484f, type: 3}
+  - {fileID: 8300000, guid: da57d148e696243418395517e767502f, type: 3}
+  - {fileID: 8300000, guid: 0cdd9575caf86a840850329c89507343, type: 3}
+  - {fileID: 8300000, guid: 17d73ef1724208349a2b0f60279a766a, type: 3}
+  - {fileID: 8300000, guid: e72b04411020d5e409fdcb91fd4ddf9a, type: 3}
+  stroke:
+  - {fileID: 8300000, guid: 86aab4715c1080f4ca26acfa17e2a226, type: 3}
+  - {fileID: 8300000, guid: 9a1c0100f5cec354cb9cfb96a7695a01, type: 3}
+  - {fileID: 8300000, guid: 97611af2c63e3ce439efb6b65b601552, type: 3}
+  - {fileID: 8300000, guid: ef416256552b31e4bacea75169413c85, type: 3}
+  - {fileID: 8300000, guid: 3486c1109f5166e45a83a99da5b735ab, type: 3}
+  drip:
+  - {fileID: 8300000, guid: bab4be3c0250b2a419ac726ae36c7e79, type: 3}
+  - {fileID: 8300000, guid: 9910de7fbb3d9cd4397524c44ce2200e, type: 3}
+  - {fileID: 8300000, guid: e3a5ab751c2cfad4c91b0069a7a592ad, type: 3}
+  - {fileID: 8300000, guid: 6029324697f6abd4197d5f908e8e9989, type: 3}
+  - {fileID: 8300000, guid: da9b75fbc7a28124898ffa313ac6570b, type: 3}
+  - {fileID: 8300000, guid: 47f762e5c234a8e459af3d619d13f65d, type: 3}
+  enterSmall: {fileID: 8300000, guid: 690adf65f9e0c424e821c6a59cd1d3a0, type: 3}
+  enterBig: {fileID: 8300000, guid: cac1ef65eb31883499867ecac373b798, type: 3}
+  exit: {fileID: 8300000, guid: 0332290f4ad38d146985bc6fd7992c55, type: 3}
+  submerge: {fileID: 8300000, guid: 535884f8da2a44e4c997262ee74c2fd9, type: 3}
+  surface: {fileID: 8300000, guid: eba08faad9dec91429e79a5784519c1e, type: 3}
+  hum: {fileID: 8300000, guid: 7cdd425da93dcb947ae53968c27bff78, type: 3}
+  airHall: {fileID: 8300000, guid: d1b46a92f869fa04393aaba5fe8d83b9, type: 3}
+  airCorridor: {fileID: 8300000, guid: 278321039ff95d44389254679f441c0b, type: 3}
+  airTank: {fileID: 8300000, guid: b00da5c755f76bf4998599cbb067df9e, type: 3}
+  lapping: {fileID: 8300000, guid: 283b7a1aa3aa1a3499ab8ab17b1c9841, type: 3}
+  underwater: {fileID: 8300000, guid: 134fda40ff0c6d842ad9ce0ad01623de, type: 3}
+  drain: {fileID: 8300000, guid: 017e84c12ded55b47b17ded0b5a3e74f, type: 3}
