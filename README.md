@@ -102,6 +102,8 @@ Unity **6000.7.1f1**로 이 폴더를 열고 `Assets/Pools/Scenes/Poolrooms.unit
 | 측정값 판정 | `python Tools/analyze_bench.py Bench/run1 Bench/run2 Bench/run3` |
 | 텍스처·소리 재생성 | `python Tools/generate_textures.py .`, `python Tools/generate_audio.py .` |
 
+EditMode 테스트 중 `ReferencePhotographsStayOutsideTheProject`는 프로젝트 옆의 `References` 폴더에 있는 참고 사진과 에셋을 대조합니다. 사진은 저작권 때문에 올리지 않았으므로 이 저장소만 받으면 14개 중 이 1개가 실패합니다.
+
 플레이어 옵션: `-poolsRoute` 고정 경로 자동 주행, `-poolsReflection probe|ssr|planar`, `-poolsBench 폴더 -poolsSeconds n -poolsWarmup n`, `-poolsRecord 폴더 -poolsFfmpeg 경로`, `-poolsFps n`.
 
 </details>
