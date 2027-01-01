@@ -10,22 +10,32 @@
 
 ## 움직이는 모습
 
-모두 배포용 빌드에서 고정 경로를 자동으로 걸으며 녹화한 장면입니다.
+GIF는 모두 배포용 빌드가 고정 경로를 자동으로 걷는 모습을 녹화한 것입니다.
 
-| | |
-|---|---|
-| ![풀 가장자리 걷기](Docs/images/gif/b_pool_edge.gif) | ![입수](Docs/images/gif/c_dive.gif) |
-| 풀 가장자리를 옆으로 걷기. 기둥이 화면을 벗어나도 반사가 끊기지 않습니다 | 계단으로 걸어 들어가 잠수 |
-| ![물속에서 올려다보기](Docs/images/gif/c_look_up.gif) | ![수면으로 올라오기](Docs/images/gif/b_surfacing.gif) |
-| 물속에서 올려다본 천장등과 굴절 | 수중 통로를 지나 수면으로 |
-| ![복도](Docs/images/gif/a_corridor.gif) | ![젖은 타일과 마른 타일](Docs/images/wet_dry.jpg) |
-| 물이 고인 타일 복도 | 물 고인 곳은 또렷하게, 마른 곳은 흐리게 비칩니다 |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="Docs/images/gif/b_pool_edge.gif" width="100%" alt="풀 가장자리 걷기"><br>풀 가장자리를 옆으로 걷기. 기둥이 화면을 벗어나도 반사가 끊기지 않습니다</td>
+<td width="50%" valign="top"><img src="Docs/images/gif/c_dive.gif" width="100%" alt="입수"><br>계단으로 걸어 들어가 잠수</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="Docs/images/gif/c_look_up.gif" width="100%" alt="물속에서 올려다보기"><br>물속에서 올려다본 천장등과 굴절</td>
+<td width="50%" valign="top"><img src="Docs/images/gif/b_surfacing.gif" width="100%" alt="수면으로 올라오기"><br>수중 통로를 지나 수면으로</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="Docs/images/gif/a_corridor.gif" width="100%" alt="복도"><br>물이 고인 타일 복도</td>
+<td width="50%" valign="top"><img src="Docs/images/shots/B6_water_level.jpg" width="100%" alt="수면 높이에서"><br>수면에 떠서 본 수영장 (정지 화면)</td>
+</tr>
+</table>
+
+![젖은 타일과 마른 타일](Docs/images/wet_dry.jpg)
+
+물이 고인 곳은 등이 또렷하게, 마른 타일은 흐리게 비칩니다.
 
 ## 공간
 
-| 복도 끝 | 큰 수영장 | 수면 높이에서 |
+| 복도 끝 | 큰 수영장 | 꺾인 복도 |
 |---|---|---|
-| ![](Docs/images/shots/A4_exit.jpg) | ![](Docs/images/shots/B1_reveal.jpg) | ![](Docs/images/shots/B6_water_level.jpg) |
+| ![](Docs/images/shots/A4_exit.jpg) | ![](Docs/images/shots/B1_reveal.jpg) | ![](Docs/images/shots/A3_bend.jpg) |
 | **깊은 수조** | **수조 안** | **수중 통로** |
 | ![](Docs/images/shots/C2_tank.jpg) | ![](Docs/images/shots/C4_under.jpg) | ![](Docs/images/shots/C6_tunnel.jpg) |
 
